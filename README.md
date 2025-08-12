@@ -295,7 +295,7 @@ Serve an interactive UI for exploring the OpenAPI document.
 
 [SwaggerUI](https://www.npmjs.com/package/swagger-ui) is one of the most popular tools for viewing OpenAPI documents and are bundled with the middleware.
 The UI is not turned on by default but can be with the option mentioned above or by using one
-of these middleware. Both interactive UIs also accept an optional object as a function argument which accepts configuration parameters for Swagger and Redoc. The full list of Swagger and Redoc configuration options can be found here: https://swagger.io/docs/open-source-tools/swagger-ui/usage/configuration/ and here: https://redocly.com/docs/redoc/config/ respectively.
+the middleware. The interactive UI also accepts an optional object as a function argument which accepts configuration parameters for Swagger. The full list of Swagger configuration options can be found here: https://swagger.io/docs/open-source-tools/swagger-ui/usage/configuration/.
 
 **Example:**
 
